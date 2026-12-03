@@ -11,7 +11,7 @@ permissions: {}
 jobs:
   static-analysis:
     name: Static Analysis
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
@@ -23,7 +23,7 @@ jobs:
 
   tests:
     name: Tests
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
@@ -47,7 +47,7 @@ jobs:
 
   tests-lowest:
     name: Tests (lowest deps)
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
@@ -67,7 +67,7 @@ jobs:
 
   security:
     name: Security Scan
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
@@ -79,7 +79,7 @@ jobs:
 
   rector:
     name: Rector Checks
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     permissions:
       contents: read
     with:
