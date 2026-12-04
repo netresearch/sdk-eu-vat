@@ -9,7 +9,7 @@ declare(strict_types=1);
  * telemetry, monitoring, dependency injection, and production patterns.
  *
  * @package Netresearch\EuVatSdk\Examples
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 

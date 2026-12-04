@@ -9,7 +9,7 @@ declare(strict_types=1);
  * with logging, timeouts, debugging, and monitoring.
  *
  * @package Netresearch\EuVatSdk\Examples
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 

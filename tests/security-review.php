@@ -12,7 +12,7 @@ use Psr\Log\AbstractLogger;
  * error message analysis, dependency scanning, and SOAP injection tests.
  *
  * @package Netresearch\EuVatSdk\Tests
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 

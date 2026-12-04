@@ -33,7 +33,7 @@ use Netresearch\EuVatSdk\Exception\ValidationException;
  * ```
  *
  * @package Netresearch\EuVatSdk\DTO\Request
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class VatRatesRequest

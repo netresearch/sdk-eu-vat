@@ -12,7 +12,7 @@ use Brick\Math\BigDecimal;
  * memory usage, and throughput for various operations.
  *
  * @package Netresearch\EuVatSdk\Tests
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 

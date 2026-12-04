@@ -1,6 +1,6 @@
 # EU VAT SOAP SDK
 
-[![Quality Assurance](https://github.com/netresearch/sdk-eu-vat/actions/workflows/quality-assurance.yml/badge.svg)](https://github.com/netresearch/sdk-eu-vat/actions/workflows/quality-assurance.yml)
+[![Quality Assurance](https://github.com/lufox-digital/sdk-eu-vat/actions/workflows/quality-assurance.yml/badge.svg)](https://github.com/lufox-digital/sdk-eu-vat/actions/workflows/quality-assurance.yml)
 [![Coverage Status](https://codecov.io/gh/netresearch/sdk-eu-vat/branch/main/graph/badge.svg)](https://codecov.io/gh/netresearch/sdk-eu-vat)
 [![Latest Stable Version](https://poser.pugx.org/netresearch/sdk-eu-vat/v/stable)](https://packagist.org/packages/netresearch/sdk-eu-vat)
 [![License](https://poser.pugx.org/netresearch/sdk-eu-vat/license)](https://packagist.org/packages/netresearch/sdk-eu-vat)
@@ -337,8 +337,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 - **Documentation**: Full API documentation available in the `docs/` directory
-- **Issues**: Report bugs and feature requests on [GitHub Issues](https://github.com/netresearch/sdk-eu-vat/issues)
-- **Security**: Report security vulnerabilities via [GitHub Security Advisories](https://github.com/netresearch/sdk-eu-vat/security/advisories/new)
+- **Issues**: Report bugs and feature requests on [GitHub Issues](https://github.com/lufox-digital/sdk-eu-vat/issues)
+- **Security**: Report security vulnerabilities via [GitHub Security Advisories](https://github.com/lufox-digital/sdk-eu-vat/security/advisories/new)
 
 ## Changelog
 

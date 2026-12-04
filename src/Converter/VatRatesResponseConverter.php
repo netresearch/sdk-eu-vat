@@ -26,7 +26,7 @@ use stdClass;
  * - ClassMap to be disabled (we handle all object construction manually)
  *
  * @package Netresearch\EuVatSdk\Converter
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class VatRatesResponseConverter

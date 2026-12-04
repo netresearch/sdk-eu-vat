@@ -14,7 +14,7 @@ namespace Netresearch\EuVatSdk\Exception;
  * - DTO validation rules are violated during construction
  *
  * @package Netresearch\EuVatSdk\Exception
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class ConversionException extends VatServiceException

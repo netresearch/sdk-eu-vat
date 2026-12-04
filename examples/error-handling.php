@@ -9,7 +9,7 @@ declare(strict_types=1);
  * and how to properly catch and handle different types of exceptions.
  *
  * @package Netresearch\EuVatSdk\Examples
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 

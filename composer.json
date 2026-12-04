@@ -11,10 +11,10 @@
         "api",
         "netresearch"
     ],
-    "homepage": "https://github.com/netresearch/sdk-eu-vat",
+    "homepage": "https://github.com/lufox-digital/sdk-eu-vat",
     "authors": [
         {
-            "name": "Netresearch DTT GmbH"
+            "name": "Lufox Digital GmbH"
         }
     ],
     "require": {
@@ -81,7 +81,7 @@
         ]
     },
     "support": {
-        "issues": "https://github.com/netresearch/sdk-eu-vat/issues",
-        "source": "https://github.com/netresearch/sdk-eu-vat"
+        "issues": "https://github.com/lufox-digital/sdk-eu-vat/issues",
+        "source": "https://github.com/lufox-digital/sdk-eu-vat"
     }
 }

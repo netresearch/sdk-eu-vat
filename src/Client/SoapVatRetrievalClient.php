@@ -58,7 +58,7 @@ use Netresearch\EuVatSdk\Telemetry\TelemetryInterface;
  * and telemetry into dedicated services with dependency injection.
  *
  * @package Netresearch\EuVatSdk\Client
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 class SoapVatRetrievalClient implements VatRetrievalClientInterface

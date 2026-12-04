@@ -47,7 +47,7 @@ use DateTimeInterface;
  * therefore return null for a sizeable share of real results.
  *
  * @package Netresearch\EuVatSdk\DTO\Response
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class VatRateResult

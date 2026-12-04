@@ -14,7 +14,7 @@ use Netresearch\EuVatSdk\Exception\VatServiceException;
  * to ensure the SDK is ready for distribution.
  *
  * @package Netresearch\EuVatSdk\Tests
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 

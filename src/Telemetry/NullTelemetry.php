@@ -38,7 +38,7 @@ namespace Netresearch\EuVatSdk\Telemetry;
  * ```
  *
  * @package Netresearch\EuVatSdk\Telemetry
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class NullTelemetry implements TelemetryInterface
