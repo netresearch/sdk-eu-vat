@@ -30,7 +30,7 @@ use VCR\VCR;
  * ```
  *
  * @package Netresearch\EuVatSdk\Tests\Integration
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 #[Group('integration')]

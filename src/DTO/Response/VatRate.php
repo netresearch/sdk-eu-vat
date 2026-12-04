@@ -49,7 +49,7 @@ use Netresearch\EuVatSdk\Exception\ParseException;
  * ```
  *
  * @package Netresearch\EuVatSdk\DTO\Response
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class VatRate implements \Stringable

@@ -43,7 +43,7 @@ use Psr\Log\NullLogger;
  * ```
  *
  * @package Netresearch\EuVatSdk\Factory
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 class VatRetrievalClientFactory

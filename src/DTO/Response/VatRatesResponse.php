@@ -67,7 +67,7 @@ use LogicException;
  * @implements ArrayAccess<int, VatRateResult>
  *
  * @package Netresearch\EuVatSdk\DTO\Response
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  * @SuppressWarnings("PHPMD.TooManyPublicMethods")
  */

@@ -28,7 +28,7 @@ use Throwable;
  * ```
  *
  * @package Netresearch\EuVatSdk\Exception
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 class SoapFaultException extends VatServiceException

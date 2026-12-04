@@ -83,7 +83,7 @@ use SoapFault;
  * ```
  *
  * @package Netresearch\EuVatSdk\EventListener
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class FaultEventListener

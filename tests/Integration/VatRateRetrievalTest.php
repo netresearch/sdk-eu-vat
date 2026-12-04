@@ -15,7 +15,7 @@ use PHPUnit\Framework\Attributes\Group;
  * Integration tests for successful VAT rate retrieval scenarios
  *
  * @package Netresearch\EuVatSdk\Tests\Integration
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 #[Group('integration')]

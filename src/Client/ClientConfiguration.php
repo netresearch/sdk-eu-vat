@@ -43,7 +43,7 @@ use Psr\Log\NullLogger;
  * ```
  *
  * @package Netresearch\EuVatSdk\Client
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class ClientConfiguration

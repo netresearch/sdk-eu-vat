@@ -37,7 +37,7 @@ use Exception;
  * ```
  *
  * @package Netresearch\EuVatSdk\Exception
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 abstract class VatServiceException extends Exception

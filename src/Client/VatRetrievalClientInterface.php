@@ -52,7 +52,7 @@ use Netresearch\EuVatSdk\Exception\ConfigurationException;
  * ```
  *
  * @package Netresearch\EuVatSdk\Client
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 interface VatRetrievalClientInterface

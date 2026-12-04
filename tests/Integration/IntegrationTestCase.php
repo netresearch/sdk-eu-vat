@@ -19,7 +19,7 @@ use VCR\VCR;
  * tests can run reliably offline after initial cassette recording.
  *
  * @package Netresearch\EuVatSdk\Tests\Integration
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 abstract class IntegrationTestCase extends TestCase

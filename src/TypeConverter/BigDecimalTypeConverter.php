@@ -55,7 +55,7 @@ use Soap\ExtSoapEngine\Configuration\TypeConverter\TypeConverterInterface;
  * ```
  *
  * @package Netresearch\EuVatSdk\TypeConverter
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 final class BigDecimalTypeConverter implements TypeConverterInterface
