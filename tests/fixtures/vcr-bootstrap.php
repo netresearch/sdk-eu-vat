@@ -24,7 +24,7 @@
  * bootstrap as a guarantee that a stray request cannot leave the machine.
  *
  * @package Netresearch\EuVatSdk\Tests
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 
