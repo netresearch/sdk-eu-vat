@@ -11,7 +11,7 @@ use VCR\VCR;
  * with the EU VAT Retrieval Service, enabling reliable offline testing.
  *
  * @package Netresearch\EuVatSdk\Tests
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license https://opensource.org/licenses/MIT MIT License
  */
 
